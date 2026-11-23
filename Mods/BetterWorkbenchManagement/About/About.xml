@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Better Workbench Management - 1.7 Waylith (Unofficial)</name>
+  <packageId>falconne.BWM</packageId>
+  <author>Falconne; unofficial 1.7 maintenance by nova</author>
+  <description>这是《Better Workbench Management（更好的工作台管理）》的非官方 1.7 适配版。基于我手头的版本做了适配，方便继续使用。
+
+保留账单复制、链接和物品计数等功能，适配新版工作台接口。修正了搬运物品统计补丁，让是否统计非人类搬运者的设置继续生效。
+
+请停用原版后再启用本版。需要支持 1.7 的 Harmony。
+遇到问题请附上日志和复现步骤。
+
+原作和相关资源归 Falconne 及原贡献者所有。这不是官方更新。原作者更新后，欢迎提醒我撤下这个临时版本。
+原版：https://steamcommunity.com/sharedfiles/filedetails/?id=935982361
+
+----------------------------------------
+
+Unofficial 1.7 compatibility version of Better Workbench Management, based on the version installed locally.
+
+Keeps bill copying, linking and item-counting features. Updates the carried-item counting patch for the new game code, including the setting for non-human carriers.
+
+Disable the original version before enabling this one. Requires Harmony with 1.7 support.
+Please include logs and reproduction steps when reporting problems.
+
+All credit for the original work goes to Falconne and the original contributors. This is not an official update. If the original author updates the mod, please let me know and I'll take this temporary version down.
+Original: https://steamcommunity.com/sharedfiles/filedetails/?id=935982361</description>
+  <url>https://ludeon.com/forums/index.php?topic=33083.0</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.1.3</modVersion>
+</ModMetaData>

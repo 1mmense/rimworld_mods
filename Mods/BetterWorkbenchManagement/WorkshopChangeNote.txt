@@ -1,0 +1,3 @@
+﻿修复账单产物统计中的漏算和重复计数，包括正在搬运的物品、物品栏及非人类装备。详细扫描按实际件数统计堆叠物品。更新非人类搬运选项的说明。
+
+Fixed missing and duplicate counts for carried items, inventories, and non-human equipment. Detailed scans now count individual items in each stack. Updated the non-human carrier setting tooltip.
