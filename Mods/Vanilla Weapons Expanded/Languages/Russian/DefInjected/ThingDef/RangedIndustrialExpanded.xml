@@ -15,7 +15,7 @@
   <VWE_Bullet_HandCannon.label>пуля ручной пушки</VWE_Bullet_HandCannon.label>
 
   <VWE_Gun_HandCannon.label>ручная пушка</VWE_Gun_HandCannon.label>
-  <VWE_Gun_HandCannon.description>Крупнокалиберный револьвер стреляющий тяжелыми пулями на большие расстояния.</VWE_Gun_HandCannon.description>
+  <VWE_Gun_HandCannon.description>Крупнокалиберный револьвер, стреляющий тяжелыми пулями на большие расстояния.</VWE_Gun_HandCannon.description>
   <VWE_Gun_HandCannon.tools.0.label>рукоятка</VWE_Gun_HandCannon.tools.0.label>
   <VWE_Gun_HandCannon.tools.1.label>ствол</VWE_Gun_HandCannon.tools.1.label>
 
@@ -25,7 +25,7 @@
   <VWE_Bullet_CombatHandgun.label>пуля боевого пистолета</VWE_Bullet_CombatHandgun.label>
 
   <VWE_CombatHandgun.label>боевой пистолет</VWE_CombatHandgun.label>
-  <VWE_CombatHandgun.description>Полуавтоматический пистолет предназначенный для личной обороны. Усовершенствованная система снижения отдачи позволяет стрелять из этого оружия значительно быстрее, чем из стандартного пистолета.</VWE_CombatHandgun.description>
+  <VWE_CombatHandgun.description>Полуавтоматический пистолет, предназначенный для личной обороны. Усовершенствованная система снижения отдачи позволяет стрелять из этого оружия значительно быстрее, чем из стандартного пистолета.</VWE_CombatHandgun.description>
   <VWE_CombatHandgun.tools.0.label>рукоятка</VWE_CombatHandgun.tools.0.label>
   <VWE_CombatHandgun.tools.1.label>ствол</VWE_CombatHandgun.tools.1.label>
 
@@ -35,7 +35,7 @@
   <VWE_Bullet_SawedOffShotgun.label>выстрел дробовика</VWE_Bullet_SawedOffShotgun.label>
 
   <VWE_SawedOffShotgun.label>обрез</VWE_SawedOffShotgun.label>
-  <VWE_SawedOffShotgun.description>Обрез двуствольного ружья. Хотя это оружие не имеет такой же дальности, как у стандартного дробовика, вблизи оно смертельно из за мощности.</VWE_SawedOffShotgun.description>
+  <VWE_SawedOffShotgun.description>Обрез двуствольного ружья. Хотя это оружие не имеет такой же дальности, как у стандартного дробовика, вблизи оно смертельно из-за мощности.</VWE_SawedOffShotgun.description>
   <VWE_SawedOffShotgun.tools.0.label>рукоятка</VWE_SawedOffShotgun.tools.0.label>
   <VWE_SawedOffShotgun.tools.1.label>ствол</VWE_SawedOffShotgun.tools.1.label>
 
@@ -45,7 +45,7 @@
   <VWE_Bullet_GrenadeLauncher.label>осколочная граната</VWE_Bullet_GrenadeLauncher.label>
 
   <VWE_Gun_GrenadeLauncher.label>гранатомет</VWE_Gun_GrenadeLauncher.label>
-  <VWE_Gun_GrenadeLauncher.description>Военный гранатомет предназначенный для уничтожения живой силы противника.</VWE_Gun_GrenadeLauncher.description>
+  <VWE_Gun_GrenadeLauncher.description>Военный гранатомет, предназначенный для уничтожения живой силы противника.</VWE_Gun_GrenadeLauncher.description>
   <VWE_Gun_GrenadeLauncher.tools.0.label>приклад</VWE_Gun_GrenadeLauncher.tools.0.label>
   <VWE_Gun_GrenadeLauncher.tools.1.label>ствол</VWE_Gun_GrenadeLauncher.tools.1.label>
 
@@ -71,20 +71,20 @@
 
   <!-- Semi-Automatic Rifle -->
 
-  <VWE_Bullet_SemiAutomaticRifle.label>пуля полуавтоматического ружья</VWE_Bullet_SemiAutomaticRifle.label>
+  <VWE_Bullet_SemiAutomaticRifle.label>пуля самозарядной винтовки</VWE_Bullet_SemiAutomaticRifle.label>
 
-  <VWE_Gun_SemiAutomaticRifle.label>полуавтоматическое ружье</VWE_Gun_SemiAutomaticRifle.label>
-  <VWE_Gun_SemiAutomaticRifle.description>Полуавтоматическая модель винтовки со стандартным затвором. Хотя и не такая точная и мощная, как предшественник, все компенсируется быстрой скоростью стрельбы.</VWE_Gun_SemiAutomaticRifle.description>
+  <VWE_Gun_SemiAutomaticRifle.label>самозарядная винтовка</VWE_Gun_SemiAutomaticRifle.label>
+  <VWE_Gun_SemiAutomaticRifle.description>Самозарядная модель винтовки со стандартным затвором. Не такая точная и мощная, как предшественник, но обладает более быстрой скорострельностью.</VWE_Gun_SemiAutomaticRifle.description>
   <VWE_Gun_SemiAutomaticRifle.tools.0.label>приклад</VWE_Gun_SemiAutomaticRifle.tools.0.label>
   <VWE_Gun_SemiAutomaticRifle.tools.1.label>ствол</VWE_Gun_SemiAutomaticRifle.tools.1.label>
 
 
   <!-- Lever-Action Rifle -->
 
-  <VWE_Bullet_LeverActionRifle.label>пуля рычажного ружья</VWE_Bullet_LeverActionRifle.label>
+  <VWE_Bullet_LeverActionRifle.label>пуля винчестера</VWE_Bullet_LeverActionRifle.label>
 
-  <VWE_Gun_LeverActionRifle.label>винтовка рычажного действия</VWE_Gun_LeverActionRifle.label>
-  <VWE_Gun_LeverActionRifle.description>Винтовка, которая использует рычаг, расположенный рядом со спусковым крючком, для загрузки в ствол патронов. Хотя это оружие не так мощно, как другие винтовки, оно обеспечивает быструю перезарядку.\n\nАктивно использовалось на диком западе из за удобства стрельбы с лошади.</VWE_Gun_LeverActionRifle.description>
+  <VWE_Gun_LeverActionRifle.label>винчестер</VWE_Gun_LeverActionRifle.label>
+  <VWE_Gun_LeverActionRifle.description>Винтовка, которая использует рычаг, расположенный рядом со спусковым крючком, для загрузки в ствол патронов. Это оружие не так мощно, как другие винтовки, но оно имеет быструю перезарядку.\n\nАктивно использовалось на диком западе из за удобства стрельбы с лошади.</VWE_Gun_LeverActionRifle.description>
   <VWE_Gun_LeverActionRifle.tools.0.label>приклад</VWE_Gun_LeverActionRifle.tools.0.label>
   <VWE_Gun_LeverActionRifle.tools.1.label>ствол</VWE_Gun_LeverActionRifle.tools.1.label>
 
@@ -168,5 +168,13 @@
   <VWE_Gun_AntiMaterialRifle.tools.0.label>приклад</VWE_Gun_AntiMaterialRifle.tools.0.label>
   <VWE_Gun_AntiMaterialRifle.tools.1.label>ствол</VWE_Gun_AntiMaterialRifle.tools.1.label>
 
+  <!-- Trench Gun -->
+
+  <VWE_Bullet_TrenchGun.label>пуля траншейного ружья</VWE_Bullet_TrenchGun.label>
+
+  <VWE_TrenchGun.label>траншейное ружьё</VWE_TrenchGun.label>
+  <VWE_TrenchGun.description>Модернизированное помповое ружье для ближнего боя в окопах.\n\nПрочная конструкция и короткий ствол обеспечивают высокую скорострельность и маневренность, позволяя накрывать врага сокрушительным залпом картечи на короткой дистанции.</VWE_TrenchGun.description>
+  <VWE_TrenchGun.tools.0.label>приклад</VWE_TrenchGun.tools.0.label>
+  <VWE_TrenchGun.tools.1.label>ствол</VWE_TrenchGun.tools.1.label>
 
 </LanguageData>
