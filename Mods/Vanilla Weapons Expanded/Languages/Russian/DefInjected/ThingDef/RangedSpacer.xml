@@ -1,60 +1,72 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Charge Pistol -->
+  <!-- ChargePistol -->
 
-  <VWE_Bullet_ChargePistol.label>заряженный выстрел</VWE_Bullet_ChargePistol.label>
+  <VWE_Bullet_ChargePistol.label>выстрел из энергопистолета</VWE_Bullet_ChargePistol.label>
 
   <VWE_Gun_ChargePistol.label>энергопистолет</VWE_Gun_ChargePistol.label>
-  <VWE_Gun_ChargePistol.description>Пистолет с энергетическими патронами. Технология импульса позволяет выстреливать заряженными патронами. Освобожденная при попадании, энергия значительно увеличивает наносимый урон.\n\nЭтот пистолет является частью стандартного вооружения имперской космопехоты.</VWE_Gun_ChargePistol.description>
-  <VWE_Gun_ChargePistol.tools.0.label>ствол</VWE_Gun_ChargePistol.tools.0.label>
+  <VWE_Gun_ChargePistol.description>Этот высокотехнологичный самозарядный пистолет использует импульсную технологию, направляя нестабильную энергию в каждый выстрел. При попадании накопленная энергия высвобождается, значительно увеличивая урон и бронепробиваемость. Компактность и надёжность делают его идеальным запасным оружием для высокотехнологичного боя.</VWE_Gun_ChargePistol.description>
+
+  <VWE_Gun_ChargePistol.tools.0.label>рукоять</VWE_Gun_ChargePistol.tools.0.label>
+  <VWE_Gun_ChargePistol.tools.1.label>ствол</VWE_Gun_ChargePistol.tools.1.label>
 
 
   <!-- Charge Shotgun -->
 
-  <VWE_Bullet_ChargeShotgun.label>заряженный выстрел</VWE_Bullet_ChargeShotgun.label>
+  <VWE_Bullet_ChargeShotgun.label>выстрел из энергодробовика</VWE_Bullet_ChargeShotgun.label>
 
   <VWE_Gun_ChargeShotgun.label>энергодробовик</VWE_Gun_ChargeShotgun.label>
-  <VWE_Gun_ChargeShotgun.description>осколочная пушка с энергетическими патронами. Технология импульса позволяет выстреливать заряженными патронами. Освобожденная при попадании, энергия значительно увеличивает наносимый урон.\n\nСмертоносный на близком расстоянии, этот дробовик был запрещен имперскими военными за причинение неизмеримой боли.</VWE_Gun_ChargeShotgun.description>
-  <VWE_Gun_ChargeShotgun.tools.0.label>ствол</VWE_Gun_ChargeShotgun.tools.0.label>
+  <VWE_Gun_ChargeShotgun.description>Современный высокотехнологичный дробовик, использующий импульсную технологию. Энергия направляется в один снаряд с высокой поражающей силой, наносящий сокрушительный урон и обладающий повышенной бронепробиваемостью на близком расстоянии. Встроенный помповый механизм обеспечивает быструю перезарядку, делая это оружие идеальным для штурма и зачистки помещений.</VWE_Gun_ChargeShotgun.description>
+
+  <VWE_Gun_ChargeShotgun.tools.0.label>приклад</VWE_Gun_ChargeShotgun.tools.0.label>
+  <VWE_Gun_ChargeShotgun.tools.1.label>ствол</VWE_Gun_ChargeShotgun.tools.1.label>
 
 
   <!-- Charge SMG -->
+  <VWE_Bullet_ChargeSMG.label>выстрел из энергопистолета-пулемёта</VWE_Bullet_ChargeSMG.label>
 
-  <VWE_Bullet_ChargeSMG.label>заряженный выстрел</VWE_Bullet_ChargeSMG.label>
+  <VWE_Gun_ChargeSMG.label>энергетический пистолет-пулемёт</VWE_Gun_ChargeSMG.label>
+  <VWE_Gun_ChargeSMG.description>Компактный пистолет-пулемёт, созданный с применением передовой импульсной технологии. Он выпускает быстрые очереди кинетических снарядов, заряженных нестабильной энергией. Ради сокрушительной огневой мощи и высокой бронепробиваемости на близком расстоянии приходится жертвовать точностью на дальних дистанциях. Благодаря высокой скорострельности и компактности он отлично подходит для зачистки закрытых помещений.</VWE_Gun_ChargeSMG.description>
 
-  <VWE_Gun_ChargeSMG.label>энерго пистолет-пулемет</VWE_Gun_ChargeSMG.label>
-  <VWE_Gun_ChargeSMG.description>Пистолет-пулемет с энергетическими патронами. Технология импульса позволяет выстреливать заряженными патронами. Освобожденная при попадании, энергия значительно увеличивает наносимый урон.\n\nСтреляет быстро, но требует короткого расстояния до мишени.</VWE_Gun_ChargeSMG.description>
-  <VWE_Gun_ChargeSMG.tools.0.label>ствол</VWE_Gun_ChargeSMG.tools.0.label>
-
+  <VWE_Gun_ChargeSMG.tools.0.label>приклад</VWE_Gun_ChargeSMG.tools.0.label>
+  <VWE_Gun_ChargeSMG.tools.1.label>ствол</VWE_Gun_ChargeSMG.tools.1.label>
 
   <!-- Charge LMG -->
+  <VWE_Bullet_ChargeLMG.label>выстрел из энергобластера</VWE_Bullet_ChargeLMG.label>
 
-  <VWE_Bullet_ChargeLMG.label>заряженный выстрел</VWE_Bullet_ChargeLMG.label>
+  <VWE_Gun_ChargeLMG.label>энергобластер</VWE_Gun_ChargeLMG.label>
+  <VWE_Gun_ChargeLMG.description>Массивное переносное энергетическое оружие, предназначенное для продолжительного подавляющего огня. Передовая импульсная технология направляет нестабильную энергию в мощные выстрелы, выпускаемые через усиленный ствол. Такая конструкция жертвует кучностью ради сосредоточенной огневой мощи, позволяя длительной очередью разрывать на части нескольких противников или разрушать сооружения.</VWE_Gun_ChargeLMG.description>
 
-  <VWE_Gun_ChargeLMG.label>энергопулемет</VWE_Gun_ChargeLMG.label>
-  <VWE_Gun_ChargeLMG.description>Пулемет с энергетическими патронами. Технология импульса позволяет выстреливать заряженными патронами. Освобожденная при попадании, энергия значительно увеличивает наносимый урон.\n\nПулемет стреляет залпом снарядов на предельной скорости, что делает его идеальным для подавления врагов в зоне действия.</VWE_Gun_ChargeLMG.description>
   <VWE_Gun_ChargeLMG.tools.0.label>ствол</VWE_Gun_ChargeLMG.tools.0.label>
-
-
-  <!-- Charge Sniper Rifle -->
-
-  <VWE_Bullet_ChargeSniperRifle.label>заряженный высокоточный выстрел</VWE_Bullet_ChargeSniperRifle.label>
-
-  <VWE_Gun_ChargeSniperRifle.label>снайперская энерговинтовка</VWE_Gun_ChargeSniperRifle.label>
-  <VWE_Gun_ChargeSniperRifle.description>Высокоточная продвинутая винтовка. Технология импульса позволяет выстреливать заряженными патронами. Освобожденная при попадании, энергия значительно увеличивает наносимый урон.\n\nНаносит огромный урон на большом расстоянии.</VWE_Gun_ChargeSniperRifle.description>
-  <VWE_Gun_ChargeSniperRifle.tools.0.label>приклад</VWE_Gun_ChargeSniperRifle.tools.0.label>
-  <VWE_Gun_ChargeSniperRifle.tools.1.label>ствол</VWE_Gun_ChargeSniperRifle.tools.1.label>
-
 
   <!-- Charge Minigun -->
 
-  <VWE_Bullet_ChargeMinigun.label>заряженный выстрел</VWE_Bullet_ChargeMinigun.label>
+  <VWE_Bullet_ChargeMinigun.label>выстрел из тяжёлого энергобластера</VWE_Bullet_ChargeMinigun.label>
 
-  <VWE_Gun_ChargeMinigun.label>многоствольный энергопулемет</VWE_Gun_ChargeMinigun.label>
-  <VWE_Gun_ChargeMinigun.description>Пулемет с вращающимся блоком стволов и импульсными патронами. Технология импульса позволяет выстреливать заряженными патронами. Освобожденная при попадании, энергия значительно увеличивает наносимый урон.\n\nСпособный покрывать всю область ливнем бронебойных снарядов, этот многоствольный пулемет часто используется наемниками из высокотехнологичных миров в корпоративных войнах.</VWE_Gun_ChargeMinigun.description>
-  <VWE_Gun_ChargeMinigun.tools.0.label>приклад</VWE_Gun_ChargeMinigun.tools.0.label>
-  <VWE_Gun_ChargeMinigun.tools.1.label>ствол</VWE_Gun_ChargeMinigun.tools.1.label>
+  <VWE_Gun_ChargeMinigun.label>тяжёлый энергобластер</VWE_Gun_ChargeMinigun.label>
+  <VWE_Gun_ChargeMinigun.description>Громадное энергетическое оружие, приспособленное для переносного использования. Оно направляет огромную энергию импульсного заряда в крупнокалиберные снаряды и выпускает их сокрушительными продолжительными очередями. Из-за своей массы оружие неудобно в обращении, но ему нет равных в способности пробивать укреплённые цели и бронеколонны.</VWE_Gun_ChargeMinigun.description>
 
+  <VWE_Gun_ChargeMinigun.tools.0.label>ствол</VWE_Gun_ChargeMinigun.tools.0.label>
+
+  <!-- Charge Rocket Launcher -->
+
+  <VWE_Gun_ChargeRocketLauncher.label>продвинутая ракетница</VWE_Gun_ChargeRocketLauncher.label>
+  <VWE_Gun_ChargeRocketLauncher.description>Переносная ракетная установка, предназначенная для стрельбы с плеча. Использует лазерное наведение для запуска ракеты с импульсным зарядом высоко в воздух. Снаряд движется по баллистической траектории, позволяя обходить укрытия и поражать цели без прямой видимости. Требуется открытая местность без крыши.</VWE_Gun_ChargeRocketLauncher.description>
+
+  <VWE_Gun_ChargeRocketLauncher.tools.0.label>приклад</VWE_Gun_ChargeRocketLauncher.tools.0.label>
+  <VWE_Gun_ChargeRocketLauncher.tools.1.label>ствол</VWE_Gun_ChargeRocketLauncher.tools.1.label>
+
+  <VWE_Rocket_AntiGrain.label>гранульная ракета</VWE_Rocket_AntiGrain.label>
+
+  <!-- Charge Sniper Rifle -->
+
+  <VWE_Bullet_ChargeSniperRifle.label>выстрел из снайперской энерговинтовки</VWE_Bullet_ChargeSniperRifle.label>
+
+  <VWE_Gun_ChargeSniperRifle.label>снайперская энерговинтовка</VWE_Gun_ChargeSniperRifle.label>
+  <VWE_Gun_ChargeSniperRifle.description>Специализированная высокоскоростная энерговинтовка, предназначенная для стрельбы на экстремально большие дистанции и пробития брони. Направляет огромную энергию импульсного заряда в один кинетический снаряд, наносящий чрезвычайно высокий урон и обладающий высокой бронепробиваемостью. Обеспечивает исключительную точность на максимальной дистанции. Из-за большого веса требует устойчивого положения для стрельбы.</VWE_Gun_ChargeSniperRifle.description>
+
+  <VWE_Gun_ChargeSniperRifle.tools.0.label>приклад</VWE_Gun_ChargeSniperRifle.tools.0.label>
+  <VWE_Gun_ChargeSniperRifle.tools.1.label>ствол</VWE_Gun_ChargeSniperRifle.tools.1.label>
 
 </LanguageData>

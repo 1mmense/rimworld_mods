@@ -1,8 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <VWE_Extinguish.label>гасить</VWE_Extinguish.label>
-  <VWE_Extinguish.deathMessage>{0} был убит.</VWE_Extinguish.deathMessage>
-
+  <VWE_Extinguish.label>тушить</VWE_Extinguish.label>
+  <VWE_Extinguish.deathMessage>{0} был убит огнетушителем.</VWE_Extinguish.deathMessage>
 
 </LanguageData>

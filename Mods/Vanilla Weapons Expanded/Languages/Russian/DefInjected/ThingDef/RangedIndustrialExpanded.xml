@@ -1,180 +1,186 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- Compound Bow -->
+  <!-- Bow Compound -->
 
   <VWE_Bow_Compound.label>блочный лук</VWE_Bow_Compound.label>
-  <VWE_Bow_Compound.description>Современный вариант лука для стрельбы на большие расстояния.\n\nБлагодаря общей мало шумности отлично подходит для охоты.</VWE_Bow_Compound.description>
-  <VWE_Bow_Compound.tools.0.label>дуга</VWE_Bow_Compound.tools.0.label>
 
-  <VWE_Arrow_Compound.label>композитная стрела</VWE_Arrow_Compound.label>
+  <VWE_Bow_Compound.description>Компактный и сложный по конструкции блочный охотничий лук. Его система блоков накапливает значительную энергию, обеспечивая высокую точность и позволяя выпускать скоростные стрелы, пробивающие броню. Благодаря низкому уровню шума он идеально подходит для скрытной охоты.</VWE_Bow_Compound.description>
 
+  <VWE_Bow_Compound.tools.0.label>плечо лука</VWE_Bow_Compound.tools.0.label>
+  <VWE_Arrow_Compound.label>стрела блочного лука</VWE_Arrow_Compound.label>
 
   <!-- Hand Cannon -->
 
-  <VWE_Bullet_HandCannon.label>пуля ручной пушки</VWE_Bullet_HandCannon.label>
+  <VWE_Gun_HandCannon.label>крупнокалиберный револьвер</VWE_Gun_HandCannon.label>
 
-  <VWE_Gun_HandCannon.label>ручная пушка</VWE_Gun_HandCannon.label>
-  <VWE_Gun_HandCannon.description>Крупнокалиберный револьвер, стреляющий тяжелыми пулями на большие расстояния.</VWE_Gun_HandCannon.description>
-  <VWE_Gun_HandCannon.tools.0.label>рукоятка</VWE_Gun_HandCannon.tools.0.label>
+  <VWE_Gun_HandCannon.description>Массивный крупнокалиберный револьвер, предназначенный для нанесения сокрушительного одиночного удара. Тяжёлая рамка и длинный ствол смягчают огромную отдачу. Он медленно извлекается, но чрезвычайно эффективен против целей благодаря мощным бронебойным патронам.</VWE_Gun_HandCannon.description>
+
+  <VWE_Gun_HandCannon.tools.0.label>рукоять</VWE_Gun_HandCannon.tools.0.label>
   <VWE_Gun_HandCannon.tools.1.label>ствол</VWE_Gun_HandCannon.tools.1.label>
 
+  <VWE_Bullet_HandCannon.label>пуля крупнокалиберного револьвера</VWE_Bullet_HandCannon.label>
 
   <!-- Combat Handgun -->
 
-  <VWE_Bullet_CombatHandgun.label>пуля боевого пистолета</VWE_Bullet_CombatHandgun.label>
-
   <VWE_CombatHandgun.label>боевой пистолет</VWE_CombatHandgun.label>
-  <VWE_CombatHandgun.description>Полуавтоматический пистолет, предназначенный для личной обороны. Усовершенствованная система снижения отдачи позволяет стрелять из этого оружия значительно быстрее, чем из стандартного пистолета.</VWE_CombatHandgun.description>
-  <VWE_CombatHandgun.tools.0.label>рукоятка</VWE_CombatHandgun.tools.0.label>
+
+  <VWE_CombatHandgun.description>Современный самозарядный пистолет с системой автоматики на основе отдачи свободного затвора, предназначенный для боя на коротких дистанциях. Он позволяет вести быстрый огонь и обладает несколько более высокой точностью, чем стандартные автоматические пистолеты.</VWE_CombatHandgun.description>
+
+  <VWE_CombatHandgun.tools.0.label>рукоять</VWE_CombatHandgun.tools.0.label>
   <VWE_CombatHandgun.tools.1.label>ствол</VWE_CombatHandgun.tools.1.label>
 
+  <VWE_Bullet_CombatHandgun.label>пуля боевого пистолета</VWE_Bullet_CombatHandgun.label>
 
-  <!-- Sawed-off Shotgun -->
-
-  <VWE_Bullet_SawedOffShotgun.label>выстрел дробовика</VWE_Bullet_SawedOffShotgun.label>
+  <!-- Sawed-Off Shotgun -->
 
   <VWE_SawedOffShotgun.label>обрез</VWE_SawedOffShotgun.label>
-  <VWE_SawedOffShotgun.description>Обрез двуствольного ружья. Хотя это оружие не имеет такой же дальности, как у стандартного дробовика, вблизи оно смертельно из-за мощности.</VWE_SawedOffShotgun.description>
-  <VWE_SawedOffShotgun.tools.0.label>рукоятка</VWE_SawedOffShotgun.tools.0.label>
+
+  <VWE_SawedOffShotgun.description>Компактное двуствольное ружьё с укороченными прикладом и стволами. Оно предназначено для боя на коротких дистанциях и выпускает широкий сокрушительный заряд дроби, что делает его грозным оружием для внезапных атак.</VWE_SawedOffShotgun.description>
+
+  <VWE_SawedOffShotgun.tools.0.label>приклад</VWE_SawedOffShotgun.tools.0.label>
   <VWE_SawedOffShotgun.tools.1.label>ствол</VWE_SawedOffShotgun.tools.1.label>
 
+  <VWE_Bullet_SawedOffShotgun.label>выстрел из дробовика</VWE_Bullet_SawedOffShotgun.label>
 
   <!-- Grenade Launcher -->
 
-  <VWE_Bullet_GrenadeLauncher.label>осколочная граната</VWE_Bullet_GrenadeLauncher.label>
+  <VWE_Gun_GrenadeLauncher.label>гранатомёт</VWE_Gun_GrenadeLauncher.label>
 
-  <VWE_Gun_GrenadeLauncher.label>гранатомет</VWE_Gun_GrenadeLauncher.label>
-  <VWE_Gun_GrenadeLauncher.description>Военный гранатомет, предназначенный для уничтожения живой силы противника.</VWE_Gun_GrenadeLauncher.description>
+  <VWE_Gun_GrenadeLauncher.description>Лёгкий гранатомёт с казённым заряжанием, стреляющий осколочными гранатами. Он забрасывает гранату на умеренное расстояние, нанося урон в небольшом радиусе взрыва.</VWE_Gun_GrenadeLauncher.description>
+
   <VWE_Gun_GrenadeLauncher.tools.0.label>приклад</VWE_Gun_GrenadeLauncher.tools.0.label>
   <VWE_Gun_GrenadeLauncher.tools.1.label>ствол</VWE_Gun_GrenadeLauncher.tools.1.label>
 
+  <VWE_Bullet_GrenadeLauncher.label>осколочная граната</VWE_Bullet_GrenadeLauncher.label>
 
   <!-- Flamethrower -->
 
-  <VWE_Gun_Flamethrower.label>огнемет</VWE_Gun_Flamethrower.label>
-  <VWE_Gun_Flamethrower.description>Механическое зажигательное устройство, предназначенное для выпуска управляемого потока горящего химического топлива.</VWE_Gun_Flamethrower.description>
+  <VWE_Gun_Flamethrower.label>огнемёт</VWE_Gun_Flamethrower.label>
+
+  <VWE_Gun_Flamethrower.description>Специализированное переносное зажигательное оружие. Оно выпускает струю раскалённого топлива, воспламеняющегося при контакте и быстро распространяющего огонь на короткой и средней дистанции. Особенно эффективно против незащищённых целей, а также при зачистке закрытых помещений и выжигании укрытий из горючих материалов.</VWE_Gun_Flamethrower.description>
+
   <VWE_Gun_Flamethrower.tools.0.label>приклад</VWE_Gun_Flamethrower.tools.0.label>
   <VWE_Gun_Flamethrower.tools.1.label>ствол</VWE_Gun_Flamethrower.tools.1.label>
 
-  <VWE_Bullet_Flamethrower.label>горючее огнемета</VWE_Bullet_Flamethrower.label>
-
-
-  <!-- Fire Extinguisher -->
-
-  <VWE_Gun_FireExtinguisher.label>огнетушитель</VWE_Gun_FireExtinguisher.label>
-  <VWE_Gun_FireExtinguisher.description>Заполненный многоцелевой пламегасящей смесью, этот предмет может быть использован для тушения любого вида пожара, встречающегося в полевых условиях.</VWE_Gun_FireExtinguisher.description>
-  <VWE_Gun_FireExtinguisher.tools.0.label>канистра</VWE_Gun_FireExtinguisher.tools.0.label>
-
-  <VWE_Bullet_FireExtinguisher.label>пламеподавитель</VWE_Bullet_FireExtinguisher.label>
-
+  <VWE_Bullet_Flamethrower.label>выстрел огнемёта</VWE_Bullet_Flamethrower.label>
 
   <!-- Semi-Automatic Rifle -->
 
-  <VWE_Bullet_SemiAutomaticRifle.label>пуля самозарядной винтовки</VWE_Bullet_SemiAutomaticRifle.label>
-
   <VWE_Gun_SemiAutomaticRifle.label>самозарядная винтовка</VWE_Gun_SemiAutomaticRifle.label>
-  <VWE_Gun_SemiAutomaticRifle.description>Самозарядная модель винтовки со стандартным затвором. Не такая точная и мощная, как предшественник, но обладает более быстрой скорострельностью.</VWE_Gun_SemiAutomaticRifle.description>
+
+  <VWE_Gun_SemiAutomaticRifle.description>Надёжная самозарядная винтовка, предназначенная для быстрого и контролируемого огня на средних и больших дистанциях. Её механизм обеспечивает более высокую скорострельность по сравнению с винтовками с продольно-скользящим затвором, позволяя постоянно держать противника под огнём.</VWE_Gun_SemiAutomaticRifle.description>
+
   <VWE_Gun_SemiAutomaticRifle.tools.0.label>приклад</VWE_Gun_SemiAutomaticRifle.tools.0.label>
   <VWE_Gun_SemiAutomaticRifle.tools.1.label>ствол</VWE_Gun_SemiAutomaticRifle.tools.1.label>
 
+  <VWE_Bullet_SemiAutomaticRifle.label>патрон самозарядной винтовки</VWE_Bullet_SemiAutomaticRifle.label>
 
   <!-- Lever-Action Rifle -->
 
-  <VWE_Bullet_LeverActionRifle.label>пуля винчестера</VWE_Bullet_LeverActionRifle.label>
-
   <VWE_Gun_LeverActionRifle.label>винчестер</VWE_Gun_LeverActionRifle.label>
-  <VWE_Gun_LeverActionRifle.description>Винтовка, которая использует рычаг, расположенный рядом со спусковым крючком, для загрузки в ствол патронов. Это оружие не так мощно, как другие винтовки, но оно имеет быструю перезарядку.\n\nАктивно использовалось на диком западе из за удобства стрельбы с лошади.</VWE_Gun_LeverActionRifle.description>
+
+  <VWE_Gun_LeverActionRifle.description>Традиционная охотничья винтовка с рычажным механизмом перезаряжания. По сравнению с винтовками с продольно-скользящим затвором она сочетает умеренную мощность и неплохую точность с возможностью быстро произвести следующий выстрел, что делает её надёжным оружием для боя на средних дистанциях.</VWE_Gun_LeverActionRifle.description>
+
   <VWE_Gun_LeverActionRifle.tools.0.label>приклад</VWE_Gun_LeverActionRifle.tools.0.label>
   <VWE_Gun_LeverActionRifle.tools.1.label>ствол</VWE_Gun_LeverActionRifle.tools.1.label>
 
+  <VWE_Bullet_LeverActionRifle.label>патрон винчестера</VWE_Bullet_LeverActionRifle.label>
 
   <!-- Light SMG -->
 
-  <VWE_Bullet_LightSMG.label>пуля легкого пп</VWE_Bullet_LightSMG.label>
+  <VWE_Gun_LightSMG.label>лёгкий пистолет-пулемёт</VWE_Gun_LightSMG.label>
 
-  <VWE_Gun_LightSMG.label>легкий пистолет-пулемет</VWE_Gun_LightSMG.label>
-  <VWE_Gun_LightSMG.description>Легкий пистолет-пулемет с открытым затвором и улучшенным охлаждением, позволяющий стрелять дольше, прежде чем оружие будет нуждаться в охлаждении.</VWE_Gun_LightSMG.description>
-  <VWE_Gun_LightSMG.tools.0.label>рукоятка</VWE_Gun_LightSMG.tools.0.label>
+  <VWE_Gun_LightSMG.description>Небольшой и лёгкий пистолет-пулемёт, разработанный для манёвренного боя на коротких дистанциях. Он ведёт быстрый автоматический огонь патронами малого калибра, что делает его эффективным вблизи, но точность быстро снижается с увеличением расстояния.</VWE_Gun_LightSMG.description>
+
+  <VWE_Gun_LightSMG.tools.0.label>рукоять</VWE_Gun_LightSMG.tools.0.label>
   <VWE_Gun_LightSMG.tools.1.label>ствол</VWE_Gun_LightSMG.tools.1.label>
 
+  <VWE_Bullet_LightSMG.label>патрон лёгкого пистолета-пулемёта</VWE_Bullet_LightSMG.label>
 
   <!-- SMG -->
+  <VWE_Gun_SMG.label>пистолет-пулемёт</VWE_Gun_SMG.label>
 
-  <VWE_Bullet_SMG.label>пуля пп</VWE_Bullet_SMG.label>
+  <VWE_Gun_SMG.description>Современный пистолет-пулемёт с магазинным питанием, созданный для подавляющего огня на коротких дистанциях. Он использует патроны малого калибра и ведёт длинные очереди, жертвуя точностью на больших расстояниях ради высокой огневой мощи вблизи.</VWE_Gun_SMG.description>
 
-  <VWE_Gun_SMG.label>пистолет-пулемет</VWE_Gun_SMG.label>
-  <VWE_Gun_SMG.description>Компактный пистолет-пулемет. Хотя точность не позволяет стрелять на большие расстояния, он наносит значительный урон на близкой дистанции.</VWE_Gun_SMG.description>
-  <VWE_Gun_SMG.tools.0.label>рукоятка</VWE_Gun_SMG.tools.0.label>
+  <VWE_Gun_SMG.tools.0.label>рукоять</VWE_Gun_SMG.tools.0.label>
   <VWE_Gun_SMG.tools.1.label>ствол</VWE_Gun_SMG.tools.1.label>
 
+  <VWE_Bullet_SMG.label>патрон пистолета-пулемёта</VWE_Bullet_SMG.label>
 
-  <!-- HMG -->
+  <!-- Heavy Machine Gun -->
 
-  <VWE_Bullet_HMG.label>пулеметная пуля</VWE_Bullet_HMG.label>
+  <VWE_Gun_HMG.label>тяжёлый пулемёт</VWE_Gun_HMG.label>
 
-  <VWE_Gun_HMG.label>тяжелый пулемет</VWE_Gun_HMG.label>
-  <VWE_Gun_HMG.description>Пулемет с водяным охлаждением. Он тяжелый и громоздкий, но наносит огромное количество урона благодаря бронебойным боеприпасам. Ленточное питание боеприпасами обеспечивают непрерывный поток пуль, пока человек, стреляющий из пулемета способе справляться с отдачей.</VWE_Gun_HMG.description>
+  <VWE_Gun_HMG.description>Тяжёлый пулемёт с газоотводной автоматикой. Массивная конструкция и длинный ствол делают его чрезвычайно тяжёлым и неповоротливым, однако он способен вести сокрушительный продолжительный огонь патронами крупного калибра, подавляя и поражая бронированные цели и группы противников.</VWE_Gun_HMG.description>
+
   <VWE_Gun_HMG.tools.0.label>приклад</VWE_Gun_HMG.tools.0.label>
   <VWE_Gun_HMG.tools.1.label>ствол</VWE_Gun_HMG.tools.1.label>
 
+  <VWE_Bullet_HMG.label>патрон тяжёлого пулемёта</VWE_Bullet_HMG.label>
 
   <!-- Service Rifle -->
 
-  <VWE_Bullet_ServiceRifle.label>пуля штурмовой винтовки</VWE_Bullet_ServiceRifle.label>
+  <VWE_Gun_ServiceRifle.label>служебная винтовка</VWE_Gun_ServiceRifle.label>
 
-  <VWE_Gun_ServiceRifle.label>штурмовая винтовка</VWE_Gun_ServiceRifle.label>
-  <VWE_Gun_ServiceRifle.description>Универсальная и прочная штурмовая винтовка, широко используемая в галактике силами милиции и наемниками.\n\nНе настолько универсальна как автомат, но гораздо скорострельнее.</VWE_Gun_ServiceRifle.description>
+  <VWE_Gun_ServiceRifle.description>Универсальная и надёжная штурмовая винтовка, широко используемая по всей галактике силами ополчения и наёмниками.
+
+  Она уступает штурмовой винтовке по мощности, но ведёт очереди по четыре выстрела.</VWE_Gun_ServiceRifle.description>
+
   <VWE_Gun_ServiceRifle.tools.0.label>приклад</VWE_Gun_ServiceRifle.tools.0.label>
   <VWE_Gun_ServiceRifle.tools.1.label>ствол</VWE_Gun_ServiceRifle.tools.1.label>
 
+  <VWE_Bullet_ServiceRifle.label>патрон служебной винтовки</VWE_Bullet_ServiceRifle.label>
 
   <!-- Battle Rifle -->
 
-  <VWE_Bullet_BattleRifle.label>пуля боевой винтовки</VWE_Bullet_BattleRifle.label>
-
   <VWE_Gun_BattleRifle.label>боевая винтовка</VWE_Gun_BattleRifle.label>
-  <VWE_Gun_BattleRifle.description>Полуавтоматическая винтовка используемая полицейскими силами для специальных операций.\n\nБолее точная и мощная, по сравнению с автоматом, но менее скорострельна.</VWE_Gun_BattleRifle.description>
+
+  <VWE_Gun_BattleRifle.description>Винтовка с газоотводной автоматикой, предназначенная для мощных и точных одиночных выстрелов на средних и больших дистанциях. В ней используются патроны большего калибра, чем в стандартной штурмовой винтовке; за счёт меньшего размера очереди она обеспечивает больший урон и лучше пробивает броню.</VWE_Gun_BattleRifle.description>
+
   <VWE_Gun_BattleRifle.tools.0.label>приклад</VWE_Gun_BattleRifle.tools.0.label>
   <VWE_Gun_BattleRifle.tools.1.label>ствол</VWE_Gun_BattleRifle.tools.1.label>
 
+  <VWE_Bullet_BattleRifle.label>патрон боевой винтовки</VWE_Bullet_BattleRifle.label>
 
   <!-- Carbine -->
 
-  <VWE_Bullet_Carbine.label>пуля карабина</VWE_Bullet_Carbine.label>
-
   <VWE_Gun_Carbine.label>карабин</VWE_Gun_Carbine.label>
-  <VWE_Gun_Carbine.description>Короткий карабин, часто используемый в ближнем бою.\n\nБлагодаря короткому стволу точен на маленьких расстояниях, но это же делает его бесполезным при стрельбе на дальние дистанции.</VWE_Gun_Carbine.description>
+
+  <VWE_Gun_Carbine.description>Универсальная штурмовая винтовка с газоотводной автоматикой, несколько укороченная и облегчённая для повышения манёвренности. Она использует промежуточный патрон и ведёт длинные очереди. Карабин отличается хорошей точностью на коротких и средних дистанциях, но уступает в точности на больших расстояниях ради удобства обращения.</VWE_Gun_Carbine.description>
+
   <VWE_Gun_Carbine.tools.0.label>приклад</VWE_Gun_Carbine.tools.0.label>
   <VWE_Gun_Carbine.tools.1.label>ствол</VWE_Gun_Carbine.tools.1.label>
-
+  <VWE_Bullet_Carbine.label>патрон карабина</VWE_Bullet_Carbine.label>
 
   <!-- Marksman Rifle -->
 
-  <Bullet_MarksmanRifle.label>пуля высокоточной винтовки</Bullet_MarksmanRifle.label>
-
   <VWE_Gun_MarksmanRifle.label>высокоточная винтовка</VWE_Gun_MarksmanRifle.label>
-  <VWE_Gun_MarksmanRifle.description>Снайперская винтовка.\n\nОбладает повышенной скорострельностью по сравнению со стандартной снайперской винтовкой.</VWE_Gun_MarksmanRifle.description>
+
+  <VWE_Gun_MarksmanRifle.description>Специализированная самозарядная винтовка. Она использует мощный патрон с большей начальной скоростью, чем у стандартной штурмовой винтовки, обеспечивая удачное сочетание точности на больших дистанциях и высокой скорости повторных выстрелов.</VWE_Gun_MarksmanRifle.description>
+
   <VWE_Gun_MarksmanRifle.tools.0.label>приклад</VWE_Gun_MarksmanRifle.tools.0.label>
   <VWE_Gun_MarksmanRifle.tools.1.label>ствол</VWE_Gun_MarksmanRifle.tools.1.label>
 
+  <Bullet_MarksmanRifle.label>патрон высокоточной винтовки</Bullet_MarksmanRifle.label>
 
-  <!-- Anti-Materiel Rifle -->
-
-  <Bullet_AntiMaterialRifle.label>пуля крупнокалиберной винтовки</Bullet_AntiMaterialRifle.label>
+  <!-- Anti-Material Rifle -->
 
   <VWE_Gun_AntiMaterialRifle.label>крупнокалиберная винтовка</VWE_Gun_AntiMaterialRifle.label>
-  <VWE_Gun_AntiMaterialRifle.description>Крупнокалиберная винтовка предназначенная для уничтожения бронированных целей, и техники противника.\n\nРаспространившаяся широко в зонах боев с механоидами, это оружие также полезно против пехоты, позволяя убить с одного попадания.</VWE_Gun_AntiMaterialRifle.description>
+
+  <VWE_Gun_AntiMaterialRifle.description>Мощная крупнокалиберная винтовка с продольно-скользящим затвором, предназначенная для поражения укреплённых позиций и бронированных целей. Обеспечивает высокий урон и бронепробиваемость на предельных дистанциях. Из-за большого веса и отдачи обращение с ней требует значительных физических усилий, а для точного выстрела необходимо долгое прицеливание.</VWE_Gun_AntiMaterialRifle.description>
   <VWE_Gun_AntiMaterialRifle.tools.0.label>приклад</VWE_Gun_AntiMaterialRifle.tools.0.label>
   <VWE_Gun_AntiMaterialRifle.tools.1.label>ствол</VWE_Gun_AntiMaterialRifle.tools.1.label>
+  <Bullet_AntiMaterialRifle.label>пуля крупнокалиберной винтовки</Bullet_AntiMaterialRifle.label>
 
   <!-- Trench Gun -->
 
-  <VWE_Bullet_TrenchGun.label>пуля траншейного ружья</VWE_Bullet_TrenchGun.label>
-
   <VWE_TrenchGun.label>траншейное ружьё</VWE_TrenchGun.label>
-  <VWE_TrenchGun.description>Модернизированное помповое ружье для ближнего боя в окопах.\n\nПрочная конструкция и короткий ствол обеспечивают высокую скорострельность и маневренность, позволяя накрывать врага сокрушительным залпом картечи на короткой дистанции.</VWE_TrenchGun.description>
-  <VWE_TrenchGun.tools.0.label>приклад</VWE_TrenchGun.tools.0.label>
-  <VWE_TrenchGun.tools.1.label>ствол</VWE_TrenchGun.tools.1.label>
 
+  <VWE_TrenchGun.description>Модернизированное помповое ружьё для ближнего боя в окопах. Прочная конструкция и короткий ствол обеспечивают высокую скорострельность и манёвренность, позволяя обрушивать на противника сокрушительный заряд картечи на короткой дистанции.</VWE_TrenchGun.description>
+
+  <VWE_TrenchGun.tools.0.label>приклад</VWE_TrenchGun.tools.0.label>
+  <VWE_TrenchGun.tools.1.label>ствол</VWE_Gun_TrenchGun.tools.1.label>
+
+  <VWE_Bullet_TrenchGun.label>выстрел из траншейного ружья</VWE_Bullet_TrenchGun.label>
 </LanguageData>
