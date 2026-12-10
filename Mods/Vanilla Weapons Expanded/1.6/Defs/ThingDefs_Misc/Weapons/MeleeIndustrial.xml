@@ -17,7 +17,9 @@
       <Mass>2</Mass>
     </statBases>
     <equippedStatOffsets>
-      <ConstructionSpeed>0.05</ConstructionSpeed>
+      <!-- <ConstructionSpeed>0.05</ConstructionSpeed> -->
+      <MiningSpeed>0.15</MiningSpeed>
+			<PlantHarvestYield>0.15</PlantHarvestYield>
     </equippedStatOffsets>
     <equippedAngleOffset>-25</equippedAngleOffset>
     <stuffCategories>
@@ -30,7 +32,7 @@
         <capacities>
           <li>Poke</li>
         </capacities>
-        <power>9</power>
+        <power>8</power>
         <armorPenetration>0.13</armorPenetration>
         <cooldownTime>2</cooldownTime>
       </li>
@@ -41,7 +43,7 @@
         </capacities>
         <power>18</power>
         <armorPenetration>0.24</armorPenetration>
-        <cooldownTime>2</cooldownTime>
+        <cooldownTime>0.8</cooldownTime>
       </li>
     </tools>
     <weaponTags>
@@ -99,7 +101,7 @@
         <capacities>
           <li>Poke</li>
         </capacities>
-        <power>9</power>
+        <power>8</power>
         <armorPenetration>0.13</armorPenetration>
         <cooldownTime>2</cooldownTime>
       </li>
@@ -108,9 +110,9 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>14</power>
+        <power>12</power>
         <armorPenetration>0.24</armorPenetration>
-        <cooldownTime>1.6</cooldownTime>
+        <cooldownTime>1.5</cooldownTime>
       </li>
     </tools>
     <recipeMaker>
@@ -181,7 +183,7 @@
         </capacities>
         <power>16</power>
         <armorPenetration>0.24</armorPenetration>
-        <cooldownTime>1.75</cooldownTime>
+        <cooldownTime>1.5</cooldownTime>
       </li>
     </tools>
     <recipeMaker>
