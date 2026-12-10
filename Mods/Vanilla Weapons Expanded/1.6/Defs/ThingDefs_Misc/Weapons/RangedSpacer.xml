@@ -55,7 +55,7 @@
 				<verbClass>Verb_Shoot</verbClass>
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>VWE_Bullet_ChargePistol</defaultProjectile>
-				<warmupTime>0.366666</warmupTime>
+				<warmupTime>0.3</warmupTime>
 				<range>23.9</range>
 				<burstShotCount>1</burstShotCount>
 				<soundCast>VWE_Shot_ChargePistol</soundCast>
@@ -109,8 +109,8 @@
 		</graphicData>
 		<projectile>
 			<damageDef>Bullet</damageDef>
-			<damageAmountBase>26</damageAmountBase>
-			<armorPenetrationBase>0.4</armorPenetrationBase>
+			<damageAmountBase>18</damageAmountBase>
+			<armorPenetrationBase>0.45</armorPenetrationBase>
 			<stoppingPower>4</stoppingPower>
 			<speed>70</speed>
 		</projectile>
@@ -132,7 +132,7 @@
 			<AccuracyShort>0.84</AccuracyShort>
 			<AccuracyMedium>0.72</AccuracyMedium>
 			<AccuracyLong>0.45</AccuracyLong>
-			<RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
+			<RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
 			<WorkToMake>45000</WorkToMake>
 		</statBases>
 		<recipeMaker>
@@ -164,6 +164,7 @@
 				<defaultProjectile>VWE_Bullet_ChargeShotgun</defaultProjectile>
 				<warmupTime>0.66666</warmupTime>
 				<range>15.9</range>
+				<burstShotCount>2</burstShotCount>
 				<soundCast>VWE_Shot_ChargeShotgun</soundCast>
 				<soundCastTail>GunTail_Heavy</soundCastTail>
 				<muzzleFlashScale>9</muzzleFlashScale>
@@ -222,11 +223,11 @@
 		<soundInteract>Interact_ChargeLance</soundInteract>
 		<statBases>
 			<Mass>2.6</Mass>
-			<AccuracyTouch>0.75</AccuracyTouch>
+			<AccuracyTouch>0.85</AccuracyTouch>
 			<AccuracyShort>0.78</AccuracyShort>
 			<AccuracyMedium>0.4</AccuracyMedium>
 			<AccuracyLong>0.15</AccuracyLong>
-			<RangedWeapon_Cooldown>1.933333</RangedWeapon_Cooldown>
+			<RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
 			<WorkToMake>40000</WorkToMake>
 		</statBases>
 		<recipeMaker>
@@ -257,9 +258,9 @@
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>VWE_Bullet_ChargeSMG</defaultProjectile>
 				<warmupTime>0.833333</warmupTime>
-				<range>16.9</range>
-				<burstShotCount>4</burstShotCount>
+				<range>24.9</range>
 				<ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+				<burstShotCount>4</burstShotCount>
 				<soundCast>VWE_Shot_ChargeSMG</soundCast>
 				<soundCastTail>GunTail_Medium</soundCastTail>
 				<muzzleFlashScale>9</muzzleFlashScale>
@@ -299,10 +300,10 @@
 		</graphicData>
 		<projectile>
 			<damageDef>Bullet</damageDef>
-			<damageAmountBase>14</damageAmountBase>
-			<armorPenetrationBase>0.22</armorPenetrationBase>
-			<stoppingPower>0.5</stoppingPower>
-			<speed>90</speed>
+			<damageAmountBase>9</damageAmountBase>
+			<armorPenetrationBase>0.35</armorPenetrationBase>
+			<stoppingPower>1</stoppingPower>
+			<speed>60</speed>
 		</projectile>
 	</ThingDef>
 
@@ -317,26 +318,26 @@
 		</graphicData>
 		<soundInteract>Interact_ChargeLance</soundInteract>
 		<statBases>
-			<Mass>20</Mass>
-			<AccuracyTouch>0.18</AccuracyTouch>
-			<AccuracyShort>0.26</AccuracyShort>
-			<AccuracyMedium>0.26</AccuracyMedium>
-			<AccuracyLong>0.18</AccuracyLong>
-			<RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+			<Mass>8.5</Mass>
+			<AccuracyTouch>0.4</AccuracyTouch>
+			<AccuracyShort>0.44</AccuracyShort>
+			<AccuracyMedium>0.3</AccuracyMedium>
+			<AccuracyLong>0.21</AccuracyLong>
+			<RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
 			<WorkToMake>85000</WorkToMake>
 		</statBases>
 		<recipeMaker>
 			<researchPrerequisite>VWE_LaserTargetingSystems</researchPrerequisite>
 			<skillRequirements>
-				<Crafting>9</Crafting>
+				<Crafting>10</Crafting>
 			</skillRequirements>
 			<recipeUsers Inherit="False">
 				<li>FabricationBench</li>
 			</recipeUsers>
 		</recipeMaker>
 		<costList>
-			<Plasteel>100</Plasteel>
-			<ComponentSpacer>6</ComponentSpacer>
+			<Plasteel>80</Plasteel>
+			<ComponentSpacer>4</ComponentSpacer>
 		</costList>
 		<weaponTags>
 			<li>SpacerGun</li>
@@ -350,10 +351,10 @@
 				<verbClass>Verb_Shoot</verbClass>
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>VWE_Bullet_ChargeLMG</defaultProjectile>
-				<warmupTime>1.25</warmupTime>
-				<range>26.9</range>
-				<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-				<burstShotCount>24</burstShotCount>
+				<warmupTime>1.8</warmupTime>
+				<range>27.9</range>
+				<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+				<burstShotCount>12</burstShotCount>
 				<soundCast>Shot_ChargeBlaster</soundCast>
 				<soundCastTail>GunTail_Heavy</soundCastTail>
 				<muzzleFlashScale>9</muzzleFlashScale>
@@ -371,6 +372,7 @@
 			</li>
 		</tools>
 	</ThingDef>
+
 	<!-- Heavy Charge Blaster -->
 	<ThingDef ParentName="BaseBullet">
 		<defName>VWE_Bullet_ChargeMinigun</defName>
@@ -381,10 +383,9 @@
 		</graphicData>
 		<projectile>
 			<damageDef>Bullet</damageDef>
-			<damageAmountBase>26</damageAmountBase>
+			<damageAmountBase>9</damageAmountBase>
 			<armorPenetrationBase>0.35</armorPenetrationBase>
-			<stoppingPower>1</stoppingPower>
-			<speed>80</speed>
+			<speed>60</speed>
 		</projectile>
 	</ThingDef>
 
@@ -402,11 +403,11 @@
 		<statBases>
 			<WorkToMake>100000</WorkToMake>
 			<Mass>24</Mass>
-			<AccuracyTouch>0.22</AccuracyTouch>
+			<AccuracyTouch>0.2</AccuracyTouch>
 			<AccuracyShort>0.3</AccuracyShort>
-			<AccuracyMedium>0.35</AccuracyMedium>
-			<AccuracyLong>0.38</AccuracyLong>
-			<RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
+			<AccuracyMedium>0.3</AccuracyMedium>
+			<AccuracyLong>0.18</AccuracyLong>
+			<RangedWeapon_Cooldown>2.8</RangedWeapon_Cooldown>
 		</statBases>
 		<equippedStatOffsets>
 			<MoveSpeed>-0.25</MoveSpeed>
@@ -436,10 +437,10 @@
 				<verbClass>Verb_Shoot</verbClass>
 				<hasStandardCommand>true</hasStandardCommand>
 				<defaultProjectile>VWE_Bullet_ChargeMinigun</defaultProjectile>
-				<warmupTime>1.25</warmupTime>
-				<range>30.9</range>
-				<ticksBetweenBurstShots>16</ticksBetweenBurstShots>
-				<burstShotCount>12</burstShotCount>
+				<warmupTime>2.8</warmupTime>
+				<range>31.9</range>
+				<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+				<burstShotCount>30</burstShotCount>
 				<soundCast>VWE_Shot_ChargeMinigun</soundCast>
 				<soundCastTail>GunTail_Medium</soundCastTail>
 				<muzzleFlashScale>9</muzzleFlashScale>
@@ -568,20 +569,21 @@
     </projectile>
   </ThingDef>
 
+<!-- Charge Sniper Rifle -->
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_ChargeSniperRifle</defName>
     <label>charge sniper slug</label>
-    <projectile>
-      <damageDef>Bullet</damageDef>
-      <damageAmountBase>40</damageAmountBase>
-      <stoppingPower>2.0</stoppingPower>
-      <armorPenetrationBase>0.45</armorPenetrationBase>
-      <speed>150</speed>
-    </projectile>
     <graphicData>
       <texPath>Things/Projectile/ChargeLanceShot</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>40</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <stoppingPower>2.0</stoppingPower>
+      <speed>150</speed>
+    </projectile>
   </ThingDef>
 
   <ThingDef ParentName="BaseHumanMakeableGun" Name="VWE_Gun_ChargeSniperRifle_Base">
@@ -602,25 +604,22 @@
       <AccuracyShort>0.6</AccuracyShort>
       <AccuracyMedium>0.85</AccuracyMedium>
       <AccuracyLong>0.95</AccuracyLong>
-      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>2.3</RangedWeapon_Cooldown>
     </statBases>
     <equippedAngleOffset>45</equippedAngleOffset>
-    <equippedStatOffsets>
-      <MoveSpeed>-0.15</MoveSpeed>
-    </equippedStatOffsets>
-    <costList>
-      <Plasteel>100</Plasteel>
-      <ComponentSpacer>8</ComponentSpacer>
-    </costList>
     <recipeMaker>
-      <recipeUsers Inherit="False">
-        <li>FabricationBench</li>
-      </recipeUsers>
       <researchPrerequisite>VWE_LaserTargetingSystems</researchPrerequisite>
       <skillRequirements>
         <Crafting>10</Crafting>
       </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
     </recipeMaker>
+    <costList>
+      <Plasteel>100</Plasteel>
+      <ComponentSpacer>8</ComponentSpacer>
+    </costList>
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
