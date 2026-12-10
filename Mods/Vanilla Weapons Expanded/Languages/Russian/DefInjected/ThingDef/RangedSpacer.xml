@@ -64,7 +64,7 @@
   <VWE_Bullet_ChargeSniperRifle.label>выстрел из снайперской энерговинтовки</VWE_Bullet_ChargeSniperRifle.label>
 
   <VWE_Gun_ChargeSniperRifle.label>снайперская энерговинтовка</VWE_Gun_ChargeSniperRifle.label>
-  <VWE_Gun_ChargeSniperRifle.description>Специализированная высокоскоростная энерговинтовка, предназначенная для стрельбы на экстремально большие дистанции и пробития брони. Направляет огромную энергию импульсного заряда в один кинетический снаряд, наносящий чрезвычайно высокий урон и обладающий высокой бронепробиваемостью. Обеспечивает исключительную точность на максимальной дистанции. Из-за большого веса требует устойчивого положения для стрельбы.</VWE_Gun_ChargeSniperRifle.description>
+  <VWE_Gun_ChargeSniperRifle.description>Специализированная трёхствольная импульсная винтовка с высокой начальной скоростью снаряда, созданная для сверхдальнего боя и поражения бронированных целей. Она вкладывает колоссальную энергию в кинетические снаряды, обеспечивая предельно высокий урон, мощное бронепробитие и высокую точность на максимальной дистанции.</VWE_Gun_ChargeSniperRifle.description>
 
   <VWE_Gun_ChargeSniperRifle.tools.0.label>приклад</VWE_Gun_ChargeSniperRifle.tools.0.label>
   <VWE_Gun_ChargeSniperRifle.tools.1.label>ствол</VWE_Gun_ChargeSniperRifle.tools.1.label>

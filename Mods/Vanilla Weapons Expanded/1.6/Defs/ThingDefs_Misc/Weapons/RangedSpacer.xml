@@ -373,7 +373,103 @@
 		</tools>
 	</ThingDef>
 
-	<!-- Heavy Charge Blaster -->
+<!-- Charge Sniper Rifle -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_ChargeSniperRifle</defName>
+    <label>charge sniper slug</label>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <stoppingPower>2.0</stoppingPower>
+      <speed>150</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun" Name="VWE_Gun_ChargeSniperRifle_Base">
+    <defName>VWE_Gun_ChargeSniperRifle</defName>
+    <label>charge sniper rifle</label>
+    <description>A specialized, high-velocity triple barreled charge rifle designed for extreme-range engagement with anti-armor capabilities. It channels immense pulse-charge energy into kinetic slugs, delivering extremely high damage and armor penetration with pinpoint accuracy at maximum distance.</description>
+    <graphicData>
+      <texPath>NewThings/ChargeSniperRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.34</drawSize>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <techLevel>Spacer</techLevel>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>5.5</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.95</AccuracyLong>
+      <RangedWeapon_Cooldown>2.3</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>VWE_LaserTargetingSystems</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <costList>
+      <Plasteel>100</Plasteel>
+      <ComponentSpacer>8</ComponentSpacer>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ChargeSniperRifle</defaultProjectile>
+        <warmupTime>2.67</warmupTime>
+        <range>44.9</range>
+		<ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>VWE_Shot_ChargeSniperRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <weaponTags Inherit="False">
+      <li>SniperRifle</li>
+      <li>SpacerGun</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>LongShots</li>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>10</power>
+        <armorPenetration>0.15</armorPenetration>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>10</power>
+        <armorPenetration>0.15</armorPenetration>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+<!-- Heavy Charge Blaster -->
 	<ThingDef ParentName="BaseBullet">
 		<defName>VWE_Bullet_ChargeMinigun</defName>
 		<label>heavy charge blaster shot</label>
@@ -567,100 +663,6 @@
       <speed>60</speed>
       <flyOverhead>true</flyOverhead>
     </projectile>
-  </ThingDef>
-
-<!-- Charge Sniper Rifle -->
-  <ThingDef ParentName="BaseBullet">
-    <defName>Bullet_ChargeSniperRifle</defName>
-    <label>charge sniper slug</label>
-    <graphicData>
-      <texPath>Things/Projectile/ChargeLanceShot</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-    </graphicData>
-    <projectile>
-      <damageDef>Bullet</damageDef>
-      <damageAmountBase>40</damageAmountBase>
-      <armorPenetrationBase>0.45</armorPenetrationBase>
-      <stoppingPower>2.0</stoppingPower>
-      <speed>150</speed>
-    </projectile>
-  </ThingDef>
-
-  <ThingDef ParentName="BaseHumanMakeableGun" Name="VWE_Gun_ChargeSniperRifle_Base">
-    <defName>VWE_Gun_ChargeSniperRifle</defName>
-    <label>charge sniper rifle</label>
-    <description>A specialized, high-velocity charge rifle designed for extreme-range engagement with anti-armor capabilities. It channels immense pulse-charge energy into a single, kinetic slug, delivering extremely high damage and armor penetration with pinpoint accuracy at maximum distance. Its bulk requires a stable firing position.</description>
-    <graphicData>
-      <texPath>NewThings/ChargeSniperRifle</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>1.34</drawSize>
-    </graphicData>
-    <soundInteract>Interact_ChargeRifle</soundInteract>
-    <techLevel>Spacer</techLevel>
-    <statBases>
-      <WorkToMake>70000</WorkToMake>
-      <Mass>5.5</Mass>
-      <AccuracyTouch>0.4</AccuracyTouch>
-      <AccuracyShort>0.6</AccuracyShort>
-      <AccuracyMedium>0.85</AccuracyMedium>
-      <AccuracyLong>0.95</AccuracyLong>
-      <RangedWeapon_Cooldown>2.3</RangedWeapon_Cooldown>
-    </statBases>
-    <equippedAngleOffset>45</equippedAngleOffset>
-    <recipeMaker>
-      <researchPrerequisite>VWE_LaserTargetingSystems</researchPrerequisite>
-      <skillRequirements>
-        <Crafting>10</Crafting>
-      </skillRequirements>
-      <recipeUsers Inherit="False">
-        <li>FabricationBench</li>
-      </recipeUsers>
-    </recipeMaker>
-    <costList>
-      <Plasteel>100</Plasteel>
-      <ComponentSpacer>8</ComponentSpacer>
-    </costList>
-    <verbs>
-      <li>
-        <verbClass>Verb_Shoot</verbClass>
-        <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Bullet_ChargeSniperRifle</defaultProjectile>
-        <warmupTime>2.67</warmupTime>
-        <range>44.9</range>
-        <soundCast>VWE_Shot_ChargeSniperRifle</soundCast>
-        <soundCastTail>GunTail_Heavy</soundCastTail>
-        <muzzleFlashScale>9</muzzleFlashScale>
-      </li>
-    </verbs>
-    <weaponTags Inherit="False">
-      <li>SniperRifle</li>
-      <li>SpacerGun</li>
-    </weaponTags>
-    <weaponClasses>
-      <li>LongShots</li>
-      <li>RangedHeavy</li>
-    </weaponClasses>
-    <tools>
-      <li>
-        <label>stock</label>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
-        <power>10</power>
-        <armorPenetration>0.15</armorPenetration>
-        <cooldownTime>2.5</cooldownTime>
-      </li>
-      <li>
-        <label>barrel</label>
-        <capacities>
-          <li>Blunt</li>
-          <li>Poke</li>
-        </capacities>
-        <power>10</power>
-        <armorPenetration>0.15</armorPenetration>
-        <cooldownTime>2.5</cooldownTime>
-      </li>
-    </tools>
   </ThingDef>
 
 </Defs>
