@@ -25,12 +25,13 @@
       <Mass>1</Mass>
     </statBases>
     <equippedStatOffsets>
-      <PlantWorkSpeed>0.03</PlantWorkSpeed>
+      <PlantWorkSpeed>0.05</PlantWorkSpeed>
     </equippedStatOffsets>
     <equippedAngleOffset>-65</equippedAngleOffset>
     <stuffCategories>
       <li>Metallic</li>
       <li>Woody</li>
+      <li>Stony</li>
     </stuffCategories>
     <recipeMaker>
       <researchPrerequisite>Smithing</researchPrerequisite>
@@ -50,15 +51,15 @@
         </capacities>
         <power>8</power>
         <armorPenetration>0.12</armorPenetration>
-        <cooldownTime>1.8</cooldownTime>
+        <cooldownTime>2</cooldownTime>
       </li>
       <li>
         <label>edge</label>
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>13</power>
-        <armorPenetration>0.2</armorPenetration>
+        <power>14</power>
+        <armorPenetration>0.25</armorPenetration>
         <cooldownTime>1.5</cooldownTime>
       </li>
     </tools>

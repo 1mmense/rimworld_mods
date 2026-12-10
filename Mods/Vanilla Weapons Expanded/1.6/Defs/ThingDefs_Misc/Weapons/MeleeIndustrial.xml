@@ -19,7 +19,6 @@
     <equippedStatOffsets>
       <!-- <ConstructionSpeed>0.05</ConstructionSpeed> -->
       <MiningSpeed>0.15</MiningSpeed>
-			<PlantHarvestYield>0.15</PlantHarvestYield>
     </equippedStatOffsets>
     <equippedAngleOffset>-25</equippedAngleOffset>
     <stuffCategories>
