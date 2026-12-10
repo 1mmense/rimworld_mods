@@ -97,7 +97,7 @@
     <projectile>
       <flyOverhead>false</flyOverhead>
       <damageDef>Bullet</damageDef>
-      <damageAmountBase>14</damageAmountBase>
+      <damageAmountBase>16</damageAmountBase>
       <stoppingPower>1.5</stoppingPower>
       <armorPenetrationBase>0.22</armorPenetrationBase>
       <speed>45</speed>
@@ -127,9 +127,9 @@
       <WorkToMake>4800</WorkToMake>
       <Mass>1.6</Mass>
       <AccuracyTouch>0.75</AccuracyTouch>
-      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyShort>0.75</AccuracyShort>
       <AccuracyMedium>0.55</AccuracyMedium>
-      <AccuracyLong>0.35</AccuracyLong>
+      <AccuracyLong>0.4</AccuracyLong>
       <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
     </statBases>
     <costList>
@@ -142,7 +142,7 @@
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_HandCannon</defaultProjectile>
         <warmupTime>0.366666</warmupTime>
-        <range>23.9</range>
+        <range>29.9</range>
         <soundCast>VWE_Shot_Handcannon</soundCast>
         <soundCastTail>GunTail_Medium</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -189,7 +189,7 @@
     </graphicData>
     <projectile>
       <damageDef>Bullet</damageDef>
-      <damageAmountBase>8</damageAmountBase>
+      <damageAmountBase>10</damageAmountBase>
       <armorPenetrationBase>0.15</armorPenetrationBase>
       <stoppingPower>0.5</stoppingPower>
       <speed>55</speed>
@@ -209,11 +209,11 @@
     <statBases>
       <WorkToMake>6200</WorkToMake>
       <Mass>1.25</Mass>
-      <AccuracyTouch>0.75</AccuracyTouch>
-      <AccuracyShort>0.6</AccuracyShort>
-      <AccuracyMedium>0.32</AccuracyMedium>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.4</AccuracyMedium>
       <AccuracyLong>0.3</AccuracyLong>
-      <RangedWeapon_Cooldown>1.23333</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>45</Steel>
@@ -233,7 +233,7 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_CombatHandgun</defaultProjectile>
-        <warmupTime>0.5</warmupTime>
+        <warmupTime>0.3</warmupTime>
         <range>23.9</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>25</ticksBetweenBurstShots>
@@ -312,7 +312,7 @@
       <AccuracyShort>0.68</AccuracyShort>
       <AccuracyMedium>0.55</AccuracyMedium>
       <AccuracyLong>0.42</AccuracyLong>
-      <RangedWeapon_Cooldown>1.45</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>1.35</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>50</Steel>
@@ -332,10 +332,10 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_SawedOffShotgun</defaultProjectile>
-        <warmupTime>0.9</warmupTime>
+        <warmupTime>0.8</warmupTime>
         <range>10.9</range>
         <burstShotCount>2</burstShotCount>
-        <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
         <soundCast>Shot_Shotgun</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -599,7 +599,7 @@
     <label>semi-automatic rifle bullet</label>
     <projectile>
       <damageDef>Bullet</damageDef>
-      <damageAmountBase>12</damageAmountBase>
+      <damageAmountBase>15</damageAmountBase>
       <armorPenetrationBase>0.27</armorPenetrationBase>
       <stoppingPower>1.5</stoppingPower>
       <speed>70</speed>
@@ -627,7 +627,7 @@
       <AccuracyShort>0.77</AccuracyShort>
       <AccuracyMedium>0.82</AccuracyMedium>
       <AccuracyLong>0.75</AccuracyLong>
-      <RangedWeapon_Cooldown>1.233333</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>65</Steel>
@@ -647,8 +647,8 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_SemiAutomaticRifle</defaultProjectile>
-        <warmupTime>1.1</warmupTime>
-        <range>29.9</range>
+        <warmupTime>1</warmupTime>
+        <range>30.9</range>
         <soundCast>VWE_Shot_SemiAutoRifle</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -714,7 +714,7 @@
       <AccuracyShort>0.7</AccuracyShort>
       <AccuracyMedium>0.65</AccuracyMedium>
       <AccuracyLong>0.6</AccuracyLong>
-      <RangedWeapon_Cooldown>1.233333</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>50</Steel>
@@ -734,7 +734,7 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_LeverActionRifle</defaultProjectile>
-        <warmupTime>0.3833333</warmupTime>
+        <warmupTime>0.4</warmupTime>
         <range>29.9</range>
         <soundCast>VWE_Shot_LeverActionRifle</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
@@ -821,10 +821,10 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_LightSMG</defaultProjectile>
-        <warmupTime>0.5833333</warmupTime>
+        <warmupTime>0.5</warmupTime>
         <range>19.9</range>
-        <burstShotCount>4</burstShotCount>
-        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
         <soundCast>VWE_Shot_LightSMG</soundCast>
         <soundCastTail>GunTail_Light</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -901,10 +901,10 @@
       <WorkToMake>18000</WorkToMake>
       <Mass>2.2</Mass>
       <AccuracyTouch>0.9</AccuracyTouch>
-      <AccuracyShort>0.6</AccuracyShort>
-      <AccuracyMedium>0.3</AccuracyMedium>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
       <AccuracyLong>0.15</AccuracyLong>
-      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>60</Steel>
@@ -915,10 +915,10 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_SMG</defaultProjectile>
-        <warmupTime>0.833333</warmupTime>
+        <warmupTime>0.6</warmupTime>
         <range>22.9</range>
         <burstShotCount>5</burstShotCount>
-        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
         <soundCast>VWE_Shot_SMG</soundCast>
         <soundCastTail>GunTail_Light</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -964,8 +964,8 @@
     <projectile>
       <damageDef>Bullet</damageDef>
       <damageAmountBase>16</damageAmountBase>
-      <armorPenetrationBase>0.22</armorPenetrationBase>
-      <stoppingPower>1.5</stoppingPower>
+      <armorPenetrationBase>0.5</armorPenetrationBase>
+      <stoppingPower>3</stoppingPower>
       <speed>48</speed>
     </projectile>
   </ThingDef>
@@ -1011,7 +1011,7 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_HMG</defaultProjectile>
-        <warmupTime>2.66666</warmupTime>
+        <warmupTime>2.4</warmupTime>
         <range>28.9</range>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
         <burstShotCount>8</burstShotCount>
@@ -1063,7 +1063,7 @@
       <damageAmountBase>10</damageAmountBase>
       <armorPenetrationBase>0.15</armorPenetrationBase>
       <stoppingPower>0.5</stoppingPower>
-      <speed>65</speed>
+      <speed>70</speed>
     </projectile>
   </ThingDef>
 
@@ -1105,9 +1105,9 @@
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_ServiceRifle</defaultProjectile>
         <warmupTime>1</warmupTime>
-        <range>28.9</range>
+        <range>30.9</range>
         <burstShotCount>4</burstShotCount>
-        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
         <soundCast>VWE_Shot_ServiceRifle</soundCast>
         <soundCastTail>GunTail_Medium</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -1183,7 +1183,7 @@
       <AccuracyShort>0.75</AccuracyShort>
       <AccuracyMedium>0.75</AccuracyMedium>
       <AccuracyLong>0.6</AccuracyLong>
-      <RangedWeapon_Cooldown>1.833333</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>65</Steel>
@@ -1195,7 +1195,7 @@
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_BattleRifle</defaultProjectile>
         <warmupTime>1.0833333</warmupTime>
-        <range>31.9</range>
+        <range>33.9</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
         <soundCast>VWE_Shot_BattleRifle</soundCast>
@@ -1240,7 +1240,7 @@
     </graphicData>
     <projectile>
       <damageDef>Bullet</damageDef>
-      <damageAmountBase>9</damageAmountBase>
+      <damageAmountBase>11</damageAmountBase>
       <armorPenetrationBase>0.16</armorPenetrationBase>
       <stoppingPower>0.5</stoppingPower>
       <speed>70</speed>
@@ -1270,10 +1270,10 @@
       <WorkToMake>40000</WorkToMake>
       <Mass>3</Mass>
       <AccuracyTouch>0.7</AccuracyTouch>
-      <AccuracyShort>0.75</AccuracyShort>
-      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
       <AccuracyLong>0.45</AccuracyLong>
-      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
     </statBases>
     <costList>
       <Steel>60</Steel>
@@ -1284,7 +1284,7 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_Carbine</defaultProjectile>
-        <warmupTime>1</warmupTime>
+        <warmupTime>0.8</warmupTime>
         <range>25.9</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
@@ -1351,7 +1351,7 @@
     <statBases>
       <WorkToMake>38000</WorkToMake>
       <Mass>3.5</Mass>
-      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyTouch>0.65</AccuracyTouch>
       <AccuracyShort>0.75</AccuracyShort>
       <AccuracyMedium>0.8</AccuracyMedium>
       <AccuracyLong>0.82</AccuracyLong>
@@ -1375,8 +1375,10 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>Bullet_MarksmanRifle</defaultProjectile>
-        <warmupTime>2.166666</warmupTime>
+        <warmupTime>1.6</warmupTime>
         <range>42.9</range>
+        <burstShotCount>2</burstShotCount>
+				<ticksBetweenBurstShots>36</ticksBetweenBurstShots>
         <soundCast>VWE_Shot_MarksmanRifle</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
@@ -1420,9 +1422,9 @@
     <label>anti-materiel impact shell</label>
     <projectile>
       <damageDef>Bullet</damageDef>
-      <damageAmountBase>40</damageAmountBase>
+      <damageAmountBase>56</damageAmountBase>
       <stoppingPower>3</stoppingPower>
-      <armorPenetrationBase>0.5</armorPenetrationBase>
+      <armorPenetrationBase>1</armorPenetrationBase>
       <speed>120</speed>
     </projectile>
     <graphicData>
@@ -1448,7 +1450,7 @@
       <AccuracyTouch>0.3</AccuracyTouch>
       <AccuracyShort>0.5</AccuracyShort>
       <AccuracyMedium>0.8</AccuracyMedium>
-      <AccuracyLong>0.9</AccuracyLong>
+      <AccuracyLong>0.92</AccuracyLong>
       <RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
     </statBases>
     <equippedAngleOffset>45</equippedAngleOffset>
@@ -1473,7 +1475,7 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>Bullet_AntiMaterialRifle</defaultProjectile>
-        <warmupTime>5</warmupTime>
+        <warmupTime>4.6</warmupTime>
         <range>44.9</range>
         <soundCast>VWE_Shot_AntiMaterialRifle</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
