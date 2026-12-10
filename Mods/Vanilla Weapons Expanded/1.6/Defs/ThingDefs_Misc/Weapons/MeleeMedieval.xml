@@ -17,12 +17,14 @@
       <Mass>1.5</Mass>
     </statBases>
     <equippedStatOffsets>
-      <ConstructionSpeed>0.05</ConstructionSpeed>
+      <ConstructionSpeed>0.08</ConstructionSpeed>
+      <ConstructSuccessChance>0.06</ConstructSuccessChance>
     </equippedStatOffsets>
     <equippedAngleOffset>-65</equippedAngleOffset>
     <stuffCategories>
       <li>Metallic</li>
       <li>Woody</li>
+      <li>Stony</li>
     </stuffCategories>
     <tools>
       <li>
@@ -39,7 +41,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>13</power>
+        <power>14</power>
         <armorPenetration>0.22</armorPenetration>
         <cooldownTime>1.6</cooldownTime>
       </li>
@@ -109,7 +111,7 @@
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>19</power>
+        <power>23</power>
         <armorPenetration>0.25</armorPenetration>
         <cooldownTime>2.6</cooldownTime>
       </li>
@@ -146,9 +148,6 @@
       <Mass>7.5</Mass>
       <VEF_MeleeWeaponRange>2</VEF_MeleeWeaponRange>
     </statBases>
-    <equippedAngleOffset>
-      <MoveSpeed>-0.35</MoveSpeed>
-    </equippedAngleOffset>
     <techLevel>Medieval</techLevel>
     <weaponTags>
       <li>MedievalMeleeAdvanced</li>
@@ -168,17 +167,8 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>11</power>
+        <power>6</power>
         <armorPenetration>0.18</armorPenetration>
-        <cooldownTime>1</cooldownTime>
-      </li>
-      <li>
-        <label>spike</label>
-        <capacities>
-          <li>Stab</li>
-        </capacities>
-        <power>16</power>
-        <armorPenetration>0.45</armorPenetration>
         <cooldownTime>3.2</cooldownTime>
       </li>
       <li>
@@ -186,9 +176,18 @@
         <capacities>
           <li>Cut</li>
         </capacities>
-        <power>18</power>
+        <power>26</power>
         <armorPenetration>0.18</armorPenetration>
-        <cooldownTime>3.5</cooldownTime>
+        <cooldownTime>2.8</cooldownTime>
+      </li>
+      <li>
+        <label>spike</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>20</power>
+        <armorPenetration>0.45</armorPenetration>
+        <cooldownTime>2.8</cooldownTime>
       </li>
     </tools>
     <recipeMaker>
@@ -202,5 +201,4 @@
       </skillRequirements>
     </recipeMaker>
   </ThingDef>
-
 </Defs>
