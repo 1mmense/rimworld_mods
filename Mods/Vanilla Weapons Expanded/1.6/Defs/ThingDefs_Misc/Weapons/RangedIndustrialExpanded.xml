@@ -689,7 +689,7 @@
       <damageAmountBase>11</damageAmountBase>
       <armorPenetrationBase>0.16</armorPenetrationBase>
       <stoppingPower>0.5</stoppingPower>
-      <speed>55</speed>
+      <speed>60</speed>
     </projectile>
     <graphicData>
       <texPath>Things/Projectile/Bullet_big</texPath>
@@ -710,9 +710,9 @@
     <statBases>
       <WorkToMake>8000</WorkToMake>
       <Mass>2.5</Mass>
-      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyTouch>0.75</AccuracyTouch>
       <AccuracyShort>0.7</AccuracyShort>
-      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyMedium>0.60</AccuracyMedium>
       <AccuracyLong>0.6</AccuracyLong>
       <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
     </statBases>
@@ -734,8 +734,8 @@
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>VWE_Bullet_LeverActionRifle</defaultProjectile>
-        <warmupTime>0.4</warmupTime>
-        <range>29.9</range>
+        <warmupTime>1</warmupTime>
+        <range>25.9</range>
         <soundCast>VWE_Shot_LeverActionRifle</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>
